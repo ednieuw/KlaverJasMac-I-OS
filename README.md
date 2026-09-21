@@ -1,5 +1,12 @@
 # Klaverjas
 
+See the rules and downloads for MacOS and Windows [here: ednieuw.com/Diversen/Klaverjas.htm](https://ednieuw.com/Diversen/Klaverjas.htm)
+
+
+
+
+**Below in progress**
+
 Klaverjas for two players, against the computer. Originally written in Turbo C for DOS,
 now rebuilt as a Windows 11 desktop program in C# and as a Swift app for iPad, iPhone
 and Mac. The hand-drawn cards from the 1990 original are still there, pixel for pixel.

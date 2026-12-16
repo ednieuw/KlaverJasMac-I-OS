@@ -1,8 +1,6 @@
 # Klaverjas
 
-See the rules and downloads for MacOS and Windows [here: ednieuw.com/Diversen/Klaverjas.htm](https://ednieuw.com/Diversen/Klaverjas.htm)
-
-
+## [Retired -> go here:](https://github.com/ednieuw/Klaverjas)
 
 
 **Below in progress**

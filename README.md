@@ -1,6 +1,6 @@
 # Klaverjas
 
-## [Retired -> go here:](https://github.com/ednieuw/Klaverjas)
+## [Retired -> go here:](https://github.com/ednieuw/Klaverjas-42)
 
 
 **Below in progress**
